@@ -19,10 +19,10 @@
    → Создание Telegram бота на python(aiogram)  
    → Работа с БД(sqlite3, DB Browser)  
 - #### [Создание P2P чата](https://github.com/CYBWAAAZ/P2PMessager) ( В ПРОЦЕССЕ )
-   → Работа с языком программирования Python 
-   → Асинхронность, многопоточность (asyncio)
-   → Работа с шифрованием (cryptography)
-   → Разные версии для образовательных целей (Standard, Encrypted, Security)
+   → Работа с языком программирования Python   
+   → Асинхронность, многопоточность (asyncio)   
+   → Работа с шифрованием (cryptography)    
+   → Разные версии для образовательных целей (Standard, Encrypted, Security)   
 ### 🔨 Работа с инструментами
 - Сетевой анализ: Wireshark, tcpdump  
 - Сканирование и атаки: nmap, hydra, john the ripper  
